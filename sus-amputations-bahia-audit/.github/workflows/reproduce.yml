@@ -1,0 +1,38 @@
+name: Reproduce Analysis
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install pinned dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run deterministic pipeline
+        run: python src/run_all.py
+
+      - name: Verify generated artifacts
+        run: |
+          test -f outputs/table1_rates_apc.csv
+          test -f outputs/table2_pettitt.csv
+          test -f outputs/table3_municipal_profiles.csv
+          test -f outputs/fig1_rates_trends.png
+          test -f outputs/fig2_demographics_screening.png
+          test -f SHA256SUMS.txt
+          cat outputs/audit_summary.json
