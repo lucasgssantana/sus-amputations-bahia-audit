@@ -3,6 +3,7 @@
 [![Reproduce Analysis](https://github.com/lucasgssantana/sus-amputations-bahia-audit/actions/workflows/reproduce.yml/badge.svg)](https://github.com/lucasgssantana/sus-amputations-bahia-audit/actions/workflows/reproduce.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--5977--775X-A6CE39.svg)](https://orcid.org/0009-0001-5977-775X)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25366555.svg)](https://doi.org/10.5281/zenodo.25366555)
 
 Pipeline computacional 100% determinístico e auditável para o estudo:
 > **Tendência temporal, dupla carga etiológica e triagem algorítmica de apoio à qualificação dos registros de amputações no SUS da Bahia, 2015–2025**
@@ -36,3 +37,4 @@ sus-amputations-bahia-audit/
 
 ## Como Citar
 Consulte o arquivo [`CITATION.cff`](CITATION.cff) ou utilize o botão *"Cite this repository"* no GitHub. Após publicação da release `v1.0.0`, o DOI imutável do Zenodo será adicionado a este README.
+
